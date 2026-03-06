@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Form Table</title>
+</head>
+<body>
+  <form id="formTable" onsubmit="showValues(event)">
+    <h1 style="text-align: center; color: rgb(27, 54, 62);">Make table for(SE322)</h1>
+    <p style="text-align: center;color:rgb(27, 54, 62)">Make a table using celspan and take value useing from</p>
+    <table id="myTable" cellspacing="0" cellpadding="5" border="1" 
+           style="width:50%; border-collapse:collapse; margin-left:auto; margin-right:auto; text-align:center;">
+      <tr>
+        <th colspan="2" style="background-color:rgb(27, 54, 62); color:white;">Name</th>
+        <th colspan="2" style="background-color:rgb(28, 59, 85); color:aliceblue;">Age</th>
+      </tr>
+      <tr>
+        <td><input type="text" id="fname1" placeholder="First name"></td>
+        <td><input type="text" id="lname1" placeholder="Last name"></td>
+        <td><input type="number" id="age1" placeholder="Age"></td>
+      </tr>
+      <tr>
+        <td><input type="text" id="fname2" placeholder="First name"></td>
+        <td><input type="text" id="lname2" placeholder="Last name"></td>
+        <td><input type="number" id="age2" placeholder="Age"></td>
+      </tr>
+    </table>
+    <br>
+    <input type="submit" value="Submit All" style="display:block; margin:10px auto;">
+    <button type="button" onclick="resetTable()" style="display:block; margin:10px auto;">Reset All</button>
+  </form>
+
+  <script>
+    function showValues(event) {
+      event.preventDefault();
+
+      let fname1 = document.getElementById("fname1").value;
+      let lname1 = document.getElementById("lname1").value;
+      let age1   = document.getElementById("age1").value;
+
+      let fname2 = document.getElementById("fname2").value;
+      let lname2 = document.getElementById("lname2").value;
+      let age2   = document.getElementById("age2").value;
+
+      let table = document.getElementById("myTable");
+
+      table.rows[1].cells[0].innerText = fname1;
+      table.rows[1].cells[1].innerText = lname1;
+      table.rows[1].cells[2].innerText = age1;
+
+      table.rows[2].cells[0].innerText = fname2;
+      table.rows[2].cells[1].innerText = lname2;
+      table.rows[2].cells[2].innerText = age2;
+    }
+
+    function resetTable() {
+      let table = document.getElementById("myTable");
+
+      table.rows[1].cells[0].innerHTML = '<input type="text" id="fname1" placeholder="First name">';
+      table.rows[1].cells[1].innerHTML = '<input type="text" id="lname1" placeholder="Last name">';
+      table.rows[1].cells[2].innerHTML = '<input type="number" id="age1" placeholder="Age">';
+
+      table.rows[2].cells[0].innerHTML = '<input type="text" id="fname2" placeholder="First name">';
+      table.rows[2].cells[1].innerHTML = '<input type="text" id="lname2" placeholder="Last name">';
+      table.rows[2].cells[2].innerHTML = '<input type="number" id="age2" placeholder="Age">';
+    }
+  </script>
+</body>
+</html>

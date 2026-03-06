@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Form Table</title>
+</head>
+<body>
+
+  <h1 style="text-align:center; color:rgb(27, 54, 62); font-size:50px;">Make table for (SE322)</h1>
+
+  <p style="text-align:center; color:rgb(27, 54, 62);">Make a table using colspan and take value using form</p>
+
+  <form action="#" method="post">
+    <table border="1" cellpadding="5" cellspacing="0" 
+           style="width:50%; border-collapse:collapse; margin:0 auto; text-align:center;">
+      <tr>
+        <th colspan="2" style="background-color:rgb(27, 54, 62); color:white;">
+          Name
+        </th>
+        <th style="background-color:rgb(28, 59, 85); color:aliceblue;">
+          Age
+        </th>
+      </tr>
+
+      <tr>
+        <td><input type="text" name="fname1" placeholder="First name"></td>
+        <td><input type="text" name="lname1" placeholder="Last name"></td>
+        <td><input type="number" name="age1" placeholder="Age"></td>
+      </tr>
+
+      <tr>
+        <td><input type="text" name="fname2" placeholder="First name"></td>
+        <td><input type="text" name="lname2" placeholder="Last name"></td>
+        <td><input type="number" name="age2" placeholder="Age"></td>
+      </tr>
+    </table>
+
+    <br>
+
+    <div style="text-align:center;">
+      <input type="submit" value="Submit All" 
+             style="background-color:rgb(27, 54, 62); color:white; padding:8px 16px; border:none; cursor:pointer;">
+      <input type="reset" value="Reset All" 
+             style="background-color:crimson; color:white; padding:8px 16px; border:none; cursor:pointer;">
+    </div>
+  </form>
+
+</body>
+</html>

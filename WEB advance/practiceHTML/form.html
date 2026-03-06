@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form>
+        <label for="fname">First name</label><br><br>
+        <input type="text" id="fname" name="fname"><br><br>
+        <label for="Lname">Last name</label><br><br>
+        <input type="text" id="Lname" name="Lname"><br><br>
+    </form>
+    <input type="Submit" Value="Submit">
+    <input type="Reset" Value="Reset">
+    <input type="text" id="fname" name="fname" placeholder="First name"><br><br>
+    <input type="text" id="Lname" name="Lname" placeholder="Last name"><br><br>
+    <input type="radio" id="male" name="gender" value="male">
+    <label for=" male"> Male</label><br>
+    <input type="radio" id="female" name="gender" value=" female">
+    <label for=" female">  Female</label><br>
+    <input type="radio" id="other" name="gender" value="other">
+    <label for=" other"> Other</label><br>
+
+    <br><br>
+    <input type="checkbox" id="Html" name="Html" value="Html">
+    <label for="Html">HTML</label><br><br>
+    <input type="checkbox" id="Css" name="Css" value="Css">
+    <label for="Css">CSS</label><br><br>
+    <input type="checkbox" id="Js" name="Js" value="Js">
+    <label for="Js">JavaScript</label><br><br>
+    <input type="checkbox" id="Python" name="Python" value="Python">
+    <label for="Python">Python</label><br><br>
+    <br><br>
+
+    <form>
+        <label for="Car">Choice a car</label>
+        <select id="Car"name="car">
+        <option value="volvo">Volvo</option>
+        <option value="saab">Saab</option>
+        <option value="mercedes" selected>Mercedes</option>
+        <option value="audi">Audi</option>
+        </select>
+    </form>
+    <br><br>
+    <form>
+
+        <textarea name="massage" id="masg" rows="10" cols="10" width="100px">Bangladesh ................</textarea>
+        <!-- <input type="Submit" Value="SAVE"> -->
+        <button type="button" onclick="alert('Save your text')">SAVE</button>
+
+    </form>
+    <br><br>
+    <form style="align-items: baseline;">
+        <fieldset style="width: 300px; color:blue; background-color:lightgray; border-radius: 10px;">
+            <legend> Personal Info</legend>
+            <label for="fname">First name</label><br><br>
+            <input type="text" id="fname" name="fname"><br><br> 
+            <label for="Lname">Last name</label><br><br>
+            <input type="text" id="Lname" name="Lname"><br><
+            <label for="email">Email</label><br><br>
+            <input type="email" id="email" name="email"><br><br>
+             <label for="password">Password</label><br><br>
+            <input type="password" id="password" name="password"><br><br>
+             <label for="date">Date of Birth</label><br><br>
+            <input type="date" id="date" name="date"><br><br>
+             <label for="color">Favorite Color</label><br><br>
+            <input type="color" id="color" name="color"><br><br>
+             <label for="number">Phone Number</label><br><br>
+            <input type="number" id="number" name="number"><br><br>
+             <label for="url">Website</label><br><br>   
+            <input type="url" id="url" name="url"><br><br>
+             <input type="Submit" Value="SAVE">
+        </fieldset>
+    </form>
+    <br><br>
+    
+    <p>The datalist element specifies a list of pre-defined options for an input element.</p>
+
+    <form action="/action_page.php">
+        <input list="browsers" name="browser">
+        <datalist id="browsers">
+            <option value="Edge">
+            <option value="Firefox">
+            <option value="Chrome">
+            <option value="Opera">
+            <option value="Safari">
+        </datalist>
+            <input type="submit">
+    </form>
+
+    <form oninput="x.value=parseInt(a.value)+ parseInt(b.value)">
+        0
+        <input type="range" id="a" name="a" value="50">
+        100+
+        <input type="range" id="b" name="b" value="25">
+        =
+        <output name="x" for="a b"></output>
+        <br><br>
+        <button type="button" onclick="alert('Your result is ' + x.value)">Calculate</button>
+
+    </form>
+    <form>
+        <input type="range" id="a" name="a" value="50">
+        <input type="range" id="b" name="b" value="25">
+            <button type="button" onclick="alert('Your result is ' + (parseInt(a.value) + parseInt(b.value)))">Calculate</button>
+        
+        <input type="submit" value="Submit">
+        <!-- ex of input type -->
+         <input type="email" id="email" name="email"><br><br>
+         <input type="password" id="password" name="password"><br><br>
+            <input type="date" id="date" name="date"><br><br>
+             <input type="color" id="color" name="color"><br><br>
+             <input type="number" id="number" name="number"><br><br>
+             <input type="url" id="url" name="url"><br><br>
+             <input type="submit" value="Submit">
+             <input type="reset" value="Reset">
+             <input type="text" id="fname" name="fname" placeholder="First name"><br><br>
+             <input type="text" id="Lname" name="Lname" placeholder="Last name"><br><br>
+             <input type="radio" id="male" name="gender" value="male">
+                <label for=" male"> Male    </label><br>
+                <input type="radio" id="female" name="gender" value=" female">
+                <label for="female">  Female  </label><br>
+                <input type="radio" id="other" name="gender" value="other">
+                <label for="other"> Other   </label><br>
+                <br><br>
+                <input type="checkbox" id="Html" name="Html" value="Html">
+                <label for="Html">HTML</label><br><br>
+                <input type="checkbox" id="Css" name="Css" value="Css">
+                <label for="Css">CSS</label><br><br>
+                <input type="checkbox" id="Js" name="Js" value="Js">
+                <label for="Js">JavaScript</label><br><br>
+
+                <input type="week" id="week" name="week"><br><br>
+                <input type="month" id="month" name="month"><br><br>
+                <input type="time" id="time" name="time"><br><br>
+                <input type="search" id="search" name="search"><br><br>
+                <input type="color" id="color" name="color"><br><br>
+                <input type="file" id="file" name="file"><br><br>
+                <input type="hidden" id="hidden" name="hidden" value="hidden value"><br><br>
+                
+    </form>
+</body>
+</html>

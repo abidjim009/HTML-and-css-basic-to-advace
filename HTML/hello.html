@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Print Hello</title>
+</head>
+<body>
+    <h1>Hello, World!</h1>
+    <p>Welcome to my first HTML page.</p>
+    <img src="image.jpg" alt="Hello Image" height ="200" width="300">  
+    <br>
+    <i> My mane in Jim</i>
+    <br>
+    <b> I am learning HTML</b>
+    <br>
+    <strong>This is my first webpage</strong>
+    <br>
+    <u>Welcome to my webpage</u>
+    <br>
+    <em>Have a great day!</em>
+    <br>
+    <mark>Thank you for visiting</mark>
+    <br>
+    <big>This is my first webpage</big>
+    <hr>
+    <small>This is my first webpage</small>
+    <br>
+    <p> H<sub>2</sub>O</p>
+    <br>
+    <sup> E=mc<sup>2</sup></sup>
+    <br>
+    <pre>
+        Lorem ipsum dolor sit amet consectetur adipisicing elit.
+         Blanditiis officia dicta iste nobis inventore iusto sit vel similique laudantium magnam quo, amet, laborum optio facere harum cumque nostrum ipsum.
+          Quasi?
+    </pre>
+    <hr>
+    <!-- using semantic tags for layout -->
+     <!-- using the Right Tags -->
+    <header>
+        <h2>This is header section</h2>
+    </header>
+    <footer>
+        <h3>This is footer section</h3>
+    </footer>
+    <main>
+        <h4>This is main section</h4>
+    </main>
+    <section>
+        <h5>This is section section</h5>
+    </section>
+    <article>
+        <h6>This is article section</h6>
+    </article>
+    <aside>
+        <p>This is aside section</p>
+    </aside>
+    <table border="1">
+        <tr>
+            <th> Name </th>
+            <th> Age </th>
+            <th> City </th>
+        </tr>
+        <tr>
+            <td> Jim </td>
+            <td> 25 </td>
+            <td> New York </td>
+        </tr>
+        <tr>
+            <td> Pam </td>
+            <td> 24 </td>
+            <td> Los Angeles </td>
+        </tr>
+        <tr>
+            <td> Dwight </td>
+            <td> 30 </td>
+            <td> Scranton </td>
+        </tr>
+    </table>
+    <form action="/submit" method="post">
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name"><br><br>
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email"><br><br>
+        <input type="submit" value="Submit">
+    </form>
+    <button type="button" onclick="alert('Button Clicked!')">Click Me!</button>
+    <list>
+        <ul>
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>JavaScript</li>
+        </ul>
+        <ol>
+            <li>First Item</li>
+            <li>Second Item</li>
+            <li>Third Item</li>
+        </ol>
+    </list>
+    <level>
+        <dl>
+            <dt>HTML</dt>
+            <dd>A markup language for creating web pages.</dd>
+            <dt>CSS</dt>
+            <dd>A style sheet language for designing web pages.</dd>
+            <dt>JavaScript</dt>
+            <dd>A programming language for web development.</dd>
+        </dl>
+    </level>
+    <label>
+        <input type="checkbox" name="subscribe" value="newsletter">
+        Subscribe to newsletter
+    </label>
+    <legend>
+        <fieldset>
+            <legend>Personal Information</legend>
+            <label for="fname">First Name:</label>
+            <input type="text" id="fname" name="fname"><br><br>
+            <label for="lname">Last Name:</label>
+            <input type="text" id="lname" name="lname"><br><br>
+        </fieldset>
+    </legend>
+    <!-- class and id's and differnet buttons for this-->
+    <div id="container" class="main-container">
+        <p class="text-primary">This is a paragraph inside a div with class and id.</p>
+        <button id="submitBtn" class="btn btn-primary" type="button">Submit</button>
+    </div>
+    <!-- select and add button for submit -->
+    <select id="fruits" name="fruits">
+        <option value="apple">Apple</option>
+        <option value="banana">Banana</option>
+        <option value="cherry">Cherry</option>
+    </select>
+    <button type="button" onclick="alert('You selected: ' + document.getElementById('fruits').value)">Submit</button>
+    <iframe src="www.jimcorporation.com" title="Example Iframe" width="300" height="200"></iframe>
+    <video width="320" height="240" controls>
+        <source src="movie.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+
+
+</body>
+</html>
